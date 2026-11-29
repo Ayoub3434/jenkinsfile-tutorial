@@ -36,7 +36,7 @@ pipeline{
         withCredentials([
           usernamePassword(credentialsId: 'server-credentials', usernameVariable: 'USER', passwordVariable: 'PWD')
         ]){
-          sh "some script ${USER} ${PWD}"
+          sh "echo ${USER} ${PWD}"
         }
         
         echo "deploying version ${VERSION}"
