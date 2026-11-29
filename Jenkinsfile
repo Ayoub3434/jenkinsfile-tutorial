@@ -20,4 +20,15 @@ pipeline{
       }
     }
   }
+  post{
+    always{
+      echo 'executed always...'
+    }
+    success{
+      echo 'executed on success...'
+    }
+    failure{
+      echo 'executed on failure...'
+    }
+  }
 }
